@@ -1,0 +1,24 @@
+# Compiled output
+out/
+*.class
+
+# IntelliJ IDEA
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries
+.idea/shelf
+*.iws
+*.ipr
+
+# macOS
+.DS_Store
+
+# large sample data files (not needed to run)
+*.bin
+
+# tile cache (downloaded at runtime)
+tile-cache/
+
+# Claude Code local settings
+.claude/settings.local.json
